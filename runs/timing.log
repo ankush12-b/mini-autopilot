@@ -1,0 +1,3 @@
+Using device: mps
+train images: 8911  val images: 977
+0.439 s/step x 1113 steps/epoch + 242 s validation = 12.2 min/epoch -> 20 epochs ~ 4.06 h
