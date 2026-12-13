@@ -1,0 +1,14 @@
+images in imgs/: 9888   usable image/mask pairs: 9888
+train: 8911   val: 977  (val = names ending in '9.png')
+mask resolutions (H, W): {'(874, 1164)': 9888}
+
+class pixel frequencies (all pairs):
+  road            19.29%
+  lane_markings    0.61%
+  undrivable      51.89%
+  movable          2.94%
+  my_car          25.26%
+  unknown->255    0.000%
+files with most unknown pixels: [('0000_0085e9e41513078a_2018-08-19--13-26-08_11_864.png', '0.00%'), ('0002_e8e95b54ed6116a6_2018-09-05--22-04-33_2_608.png', '0.00%'), ('0003_97a4ec76e41e8853_2018-09-29--22-46-37_5_585.png', '0.00%'), ('0004_2ac95059f70d76eb_2018-05-12--17-46-52_56_371.png', '0.00%'), ('0005_836d09212ac1b8fa_2018-06-15--15-57-15_23_345.png', '0.00%')]
+
+saved outputs/data_samples.png
