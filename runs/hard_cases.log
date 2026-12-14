@@ -1,0 +1,7 @@
+Using device: mps
+brightness: min 9  p5 19  median 76  max 136
+all          n= 977  mIoU 0.8907  road 0.938  lane_markings 0.688  undrivable 0.978  movable 0.864  my_car 0.986
+hard (dark)  n= 295  mIoU 0.8770  road 0.932  lane_markings 0.686  undrivable 0.976  movable 0.806  my_car 0.986
+rest         n= 682  mIoU 0.8947  road 0.940  lane_markings 0.689  undrivable 0.979  movable 0.879  my_car 0.986
+saved outputs/failure_cases.png
+saved runs/hard_cases.json
